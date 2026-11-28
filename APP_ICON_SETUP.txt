@@ -1,0 +1,9 @@
+GigNotes round/adaptive app icon
+
+- assets/icon-only.png: full round icon source
+- assets/icon-foreground.png: transparent foreground inset for Android adaptive icon safe area
+- assets/icon-background.png: dark background layer
+- assets/splash.png: centered branded splash source
+- www icon files and manifest updated for PWA
+
+GitHub Actions creates the Android project, generates launcher/adaptive icons with @capacitor/assets, syncs, and builds the APK.

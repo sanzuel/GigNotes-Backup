@@ -1,0 +1,22 @@
+GIGNOTES ICON FIX - IMPORTANT
+
+This ZIP is arranged with repository files directly at the ZIP root.
+
+1. Extract this ZIP.
+2. In your GitHub repository, make sure these are at the repository ROOT:
+   assets/
+   www/
+   package.json
+   capacitor.config.json
+   .github/workflows/build-apk.yml
+3. The updated launcher icon sources are:
+   assets/icon.png
+   assets/icon-foreground.png
+   assets/icon-background.png
+4. If your repository already contains an android/ folder, remove it from the repository before the next build (this workflow also creates a clean Android project in the runner).
+5. Commit/push the files to the main branch.
+6. GitHub > Actions > Build GigNotes APK with Updated Icon > open the newest successful run.
+7. Download the artifact named GigNotes-APK-Updated-Icon and install the APK inside it.
+8. Uninstall the old GigNotes app before installing the new APK if Android continues showing the cached old icon.
+
+Do not upload the ZIP as one nested folder. Upload the extracted CONTENTS so the paths above appear directly in the repository root.
